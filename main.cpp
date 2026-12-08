@@ -1,7 +1,7 @@
 #include <iostream>
 #include <random>
 
-int main() {
+void play_game() {
   std::random_device rd;
   std::mt19937 gen(rd());
   std::uniform_int_distribution<int> dist(1, 100);
@@ -17,13 +17,15 @@ int main() {
     num_guesses++;
     if (guess == secret) {
       std::cout << "Correct!\n";
-      std:: cout << "You got it in" << num_guesses << "tries!\n";
+      std::cout << "You got it in " << num_guesses << " tries!\n";
     } else if (guess > secret) {
       std::cout << "Too high. Try a smaller number.\n";
     } else if (guess < secret) {
       std::cout << "Too low. Try a larger number.\n";
     }
   }
-
+}
+int main() {
+  play_game();
   return 0;
 }
