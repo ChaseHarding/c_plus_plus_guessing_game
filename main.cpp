@@ -26,6 +26,13 @@ void play_game() {
   }
 }
 int main() {
-  play_game();
+  char answer;
+
+  do {
+    play_game();
+    std::cout << "Play again?\n";
+    std::cin >> answer;
+  } while (answer == 'y');
+
   return 0;
 }
