@@ -10,7 +10,7 @@ void play_game() {
   int num_guesses = 0;
 
   std::cout << "Welcome to the guessing game!\n";
-  std::cout << "Enter a number you guess to be correct!: ";
+  std::cout << "Enter a number: ";
 
   while (guess != secret) {
     std::cin >> guess;
@@ -30,7 +30,7 @@ int main() {
 
   do {
     play_game();
-    std::cout << "Play again?\n";
+    std::cout << "Play again? (y/n)\n";
     std::cin >> answer;
   } while (answer == 'y');
 
